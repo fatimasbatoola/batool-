@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Mobile Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mobile-container">
+        <div class="status-bar">
+            <span id="live-clock" style="font-size: 12px; font-weight: bold;">00:00</span>
+            <div style="font-size: 12px;"> 100%</div>
+        </div>
+
+        <div class="screen">
+            <h1>Virtual Mobile</h1>
+            
+            <div class="widgets-container">
+                <div class="widget" onclick="window.location.href='calendar.html'">
+                    <div class="icon">📅</div>
+                    <h3>Calendar</h3>
+                    <button class="button">Open</button>
+                </div>
+                
+                <div class="widget" onclick="window.location.href='stopwatch.html'">
+                   <div class="icon">⏱️</div>
+                    <h3>Stopwatch</h3>
+                    <button class="button">Open</button>
+                </div>
+
+                <div class="widget" onclick="window.location.href='todo.html'">
+                    <div class="icon">📝</div>
+                    <h3>To-Do</h3>
+                    <button class="button">Open</button>
+                </div>
+
+                <div class="widget" onclick="window.location.href='calculator.html'">
+                    <div class="icon">🧮</div>
+                    <h3>Calculator</h3>
+                    <button class="button">Open</button>
+                </div>
+                <div class="widget" onclick="window.location.href='game.html'">
+                    <div class="icon">🎮</div>
+                    <h3>Game</h3>
+                    <button class="button">Open</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-bar">
+            <div class="home-circle" onclick="window.location.href='index.html'" 
+                 onmouseover="this.style.backgroundColor='#f0f0f0'" 
+                 onmouseout="this.style.backgroundColor='transparent'">
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+        
+    
+</body>
+</html>

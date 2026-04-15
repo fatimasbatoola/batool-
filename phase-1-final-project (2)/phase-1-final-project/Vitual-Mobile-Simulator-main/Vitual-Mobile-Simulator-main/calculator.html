@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+     <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <div class="index">
+        <input type="text" class="result" id="result" readonly />
+        
+        <div class="button-grid">
+            <button class="btn clearBtn" onclick="clearResult()">CLEAR (C)</button>
+            
+            <button class="btn" onclick="getNumber('7')">7</button>
+            <button class="btn" onclick="getNumber('8')">8</button>
+            <button class="btn" onclick="getNumber('9')">9</button>
+            <button class="btn operator" onclick="getNumber('*')">×</button>
+            
+            <button class="btn" onclick="getNumber('4')">4</button>
+            <button class="btn" onclick="getNumber('5')">5</button>
+            <button class="btn" onclick="getNumber('6')">6</button>
+            <button class="btn operator" onclick="getNumber('-')">-</button>
+            
+            <button class="btn" onclick="getNumber('1')">1</button>
+            <button class="btn" onclick="getNumber('2')">2</button>
+            <button class="btn" onclick="getNumber('3')">3</button>
+            <button class="btn operator" onclick="getNumber('+')">+</button>
+           
+            
+            <button class="btn zero" onclick="getNumber('0')">0</button>
+            <button class="btn equals" onclick="getResult()">=</button>
+             <button class="btn operator" onclick="getNumber('/')">÷</button>
+        </div>
+    </div>
+
+    <div style="margin-top: 30px;">
+        <button onclick="window.location.href='index.html'" style="padding: 12px 25px; border-radius: 30px; border: none; background: rgba(255,255,255,0.2); color: white; cursor: pointer; backdrop-filter: blur(10px);">
+             Back to Home
+        </button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

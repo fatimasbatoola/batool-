@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Stopwatch</title>
+     <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+   <h2>⏱ STOPWATCH</h2>
+
+    <div class="watch-container">
+        <div class="time-display">
+            <span id="min">00</span>:<span id="sec">00</span>:<span id="msec">00</span>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button class="sw-btn start" onclick="start()">Start</button>
+        <button class="sw-btn pause" onclick="stop()">Pause</button>
+        <button class="sw-btn reset" onclick="reset()">Reset</button>
+    </div>
+
+    <div class="home-nav">
+        <button class="home-btn" onclick="window.location.href='index.html'">
+             Back to Home
+        </button>
+    </div>
+
+    <script src="stopwatch.js"></script>
+</body>
+</html>

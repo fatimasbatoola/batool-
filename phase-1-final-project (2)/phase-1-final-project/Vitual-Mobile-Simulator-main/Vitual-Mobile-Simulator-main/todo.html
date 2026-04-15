@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body class="bgimg">
+    <div class="container">
+        <h1>To-Do List</h1>
+       <div>
+        <input type="text" id="todo-item" placeholder="Enter a task" />
+        <input type="date" id="todo-date" style="width: 150px; padding: 10px;" />
+    
+    <button class="add-btn" onclick="addTodo()">ADD ITEM</button>
+    <button class="delete-all-btn" onclick="deleteAll()">DELETE ALL</button>
+</div>
+        <ul id="list"></ul>
+    </div>
+
+    <script src="todo.js"></script>
+    <div style="position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 1000;">
+    <button onclick="window.location.href='index.html'" style="padding: 10px 20px; border-radius: 20px; border: none; background: #333; color: white; cursor: pointer;">
+        Back to Home
+    </button>
+</div>
+</body>
+</html>
